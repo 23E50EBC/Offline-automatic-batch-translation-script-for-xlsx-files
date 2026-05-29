@@ -1,0 +1,2 @@
+# Offline-automatic-batch-translation-script-for-xlsx-files
+离线自动xlsx批量翻译脚本，只需要在合适的路径下安装需求后执行一次下载器，就能自动生成本地run.bat，随后把待翻译的xlsx拖到bat上即可使用，脚本会自动翻译xlsx中第一列的英文单词或短语为中文
